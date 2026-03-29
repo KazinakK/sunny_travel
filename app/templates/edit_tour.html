@@ -1,0 +1,84 @@
+﻿{% extends 'base.html' %}
+
+{% block content %}
+<style>
+    h2 {
+        color: #001F3E;
+    }
+    .form-label {
+        color: #001F3E;
+    }
+    .btn-primary {
+        background-color: #A79DFD;
+        border-color: #A79DFD;
+    }
+    .btn-primary:hover {
+        background-color: #8f85d9;
+        border-color: #8f85d9;
+    }
+    .btn-secondary {
+        background-color: #F6F1EE;
+        border-color: #A79DFD;
+        color: #001F3E;
+    }
+    .form-control {
+        border-color: #A79DFD;
+    }
+    .form-control:focus {
+        border-color: #001F3E;
+        box-shadow: 0 0 0 0.25rem rgba(167, 157, 253, 0.25);
+    }
+</style>
+<div class="container mt-4">
+    <h2>Редактировать тур</h2>
+    <form method="POST">
+        {{ form.hidden_tag() }}
+        <div class="row mb-3">
+            <div class="col-md-6">
+                {{ form.name.label(class="form-label") }}
+                {{ form.name(class="form-control") }}
+            </div>
+            <div class="col-md-3">
+                {{ form.country.label(class="form-label") }}
+                {{ form.country(class="form-control") }}
+            </div>
+            <div class="col-md-3">
+                {{ form.city.label(class="form-label") }}
+                {{ form.city(class="form-control") }}
+            </div>
+        </div>
+        <div class="row mb-3">
+            <div class="col-md-4">
+                {{ form.start_date.label(class="form-label") }}
+                {{ form.start_date(class="form-control") }}
+            </div>
+            <div class="col-md-4">
+                {{ form.end_date.label(class="form-label") }}
+                {{ form.end_date(class="form-control") }}
+            </div>
+            <div class="col-md-4">
+                {{ form.price.label(class="form-label") }}
+                {{ form.price(class="form-control") }}
+            </div>
+        </div>
+        <div class="mb-3">
+            {{ form.description.label(class="form-label") }}
+            {{ form.description(class="form-control", rows=5) }}
+        </div>
+        <div class="row mb-3">
+            <div class="col-md-6">
+                {{ form.tour_type.label(class="form-label") }}
+                {{ form.tour_type(class="form-select") }}
+            </div>
+            <div class="col-md-6 d-flex align-items-end">
+                <div class="form-check">
+                    {{ form.is_hot(class="form-check-input") }}
+                    {{ form.is_hot.label(class="form-check-label") }}
+                </div>
+            </div>
+        </div>
+        <button type="submit" class="btn btn-primary">Сохранить изменения</button>
+        <a href="{{ url_for('tour.tour_detail', tour_id=tour.id) }}" class="btn btn-secondary">Отмена</a>
+    </form>
+</div>
+{% endblock %}

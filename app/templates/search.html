@@ -1,0 +1,183 @@
+﻿{% extends 'base.html' %}
+{% block title %}Поиск туров – Sunny Travel{% endblock %}
+
+{% block content %}
+<!-- Заголовок -->
+<h2 class="mb-4" style="color: #001F3E;"><i class="fas fa-search me-2"></i>Результаты поиска</h2>
+
+<!-- Форма поиска -->
+<form method="GET" class="row g-3 mb-4 align-items-end">
+    <div class="col-md-3">
+        <input type="text" name="q" value="{{ query }}" class="form-control" placeholder="Название, страна или город">
+    </div>
+    <div class="col-md-2">
+        <select name="tour_type" class="form-select">
+            <option value="">Все типы</option>
+            <option value="cruise" {% if tour_type == 'cruise' %}selected{% endif %}>Круизный</option>
+            <option value="resort" {% if tour_type == 'resort' %}selected{% endif %}>Курортный</option>
+            <option value="tourist" {% if tour_type == 'tourist' %}selected{% endif %}>Туристический</option>
+            <option value="business" {% if tour_type == 'business' %}selected{% endif %}>Бизнес</option>
+            <option value="exclusive" {% if tour_type == 'exclusive' %}selected{% endif %}>Эксклюзивный</option>
+        </select>
+    </div>
+    <div class="col-md-2">
+        <div class="form-check">
+            <input class="form-check-input" type="checkbox" id="hot" name="hot" {% if hot %}checked{% endif %}>
+            <label class="form-check-label" for="hot" style="color: #001F3E;">Горящий тур</label>
+        </div>
+    </div>
+    <div class="col-md-2">
+        <button class="btn btn-primary w-100" type="submit" style="background-color: #A79DFD;">
+            <i class="fas fa-search me-1"></i>Поиск
+        </button>
+    </div>
+</form>
+
+<!-- Макрос для отображения типа тура -->
+{% macro get_tour_type_name(type) %}
+    {% if type == 'cruise' %}Круизный
+    {% elif type == 'resort' %}Курортный
+    {% elif type == 'business' %}Бизнес
+    {% elif type == 'exclusive' %}Эксклюзивный
+    {% else %}Туристический
+    {% endif %}
+{% endmacro %}
+
+{% macro get_tour_type_color(type) %}
+    {% if type == 'cruise' %}#5DADE2
+    {% elif type == 'resort' %}#58D68D
+    {% elif type == 'business' %}#AED6F1
+    {% elif type == 'exclusive' %}#BB8FCE
+    {% else %}#F5B041
+    {% endif %}
+{% endmacro %}
+
+<!-- Список туров -->
+{% if tours %}
+<div class="row">
+    {% for tour in tours %}
+    <div class="col-md-4 mb-4 d-flex align-items-stretch">
+        <div class="card position-relative shadow-sm w-100" style="border-radius: 1rem; overflow: hidden; background-color: #F6F1EE;">
+
+            <!-- Метка "Горящий тур" (слева) -->
+            {% if tour.is_hot %}
+            <div class="position-absolute top-0 start-0 text-white fw-bold px-3 py-1"
+                 style="background-color: #E5662F; border-bottom-right-radius: 0.5rem; z-index: 10;">
+                Горящий тур
+            </div>
+            {% endif %}
+
+            <!-- Метка типа тура (справа) -->
+            <div class="position-absolute top-0 end-0 text-white fw-bold px-3 py-1"
+                 style="background-color: {{ get_tour_type_color(tour.tour_type) }}; border-bottom-left-radius: 0.5rem; z-index: 10;">
+                {{ get_tour_type_name(tour.tour_type) }}
+            </div>
+
+            <!-- Карусель изображений -->
+            {% if tour.images %}
+            <div id="carouselSearch{{ tour.id }}" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-inner">
+                    {% for image in tour.images.split(',') %}
+                    <div class="carousel-item {% if loop.first %}active{% endif %}">
+                        <img src="{{ url_for('static', filename='uploads/' ~ image) }}"
+                             class="d-block w-100" style="height: 200px; object-fit: cover;" alt="{{ tour.title }}">
+                    </div>
+                    {% endfor %}
+                </div>
+            </div>
+            {% endif %}
+
+            <!-- Содержимое карточки -->
+            <div class="card-body bg-white d-flex flex-column justify-content-between rounded-bottom" style="padding: 1rem 1.25rem;">
+                <div>
+                    <h5 class="fw-bold text-dark mb-2">{{ tour.title }}</h5>
+                    <p class="text-muted mb-1"><i class="fas fa-map-marker-alt me-1 text-warning"></i>{{ tour.country }}, {{ tour.city }}</p>
+                    <p class="text-muted"><i class="fas fa-calendar-alt me-1 text-info"></i>{{ tour.start_date }} — {{ tour.end_date }}</p>
+                </div>
+
+                <!-- Цена -->
+                <div class="mb-2">
+                    <span class="d-block text-success fw-bold" style="font-size: 1.2rem;">
+                        <i class="fas fa-ruble-sign me-1"></i>{{ tour.price }}
+                    </span>
+                    {% if tour.is_hot %}
+                    <span class="text-muted text-decoration-line-through" style="font-size: 0.9rem;">
+                        {{ (tour.price * 1.15)|round(0, 'ceil') }} ₽
+                    </span>
+                    {% endif %}
+                </div>
+
+                <!-- Кнопки -->
+                <div class="d-flex justify-content-between align-items-center">
+                    <a href="{{ url_for('tour.tour_detail', tour_id=tour.id) }}"
+                       class="btn btn-sm fw-bold"
+                       style="border: 1px solid #A79DFD; color: #A79DFD; background-color: transparent;">
+                        Подробнее
+                    </a>
+
+                    {% if current_user.is_authenticated and (current_user.is_admin or current_user.is_manager) %}
+                    <!-- Редактировать -->
+                    <a href="{{ url_for('tour.edit_tour', tour_id=tour.id) }}"
+                       class="btn btn-outline-secondary btn-sm rounded-circle"
+                       style="position: absolute; bottom: 30px; right: 70px;"
+                       title="Редактировать тур">
+                        <i class="fas fa-cog"></i>
+                    </a>
+
+                    <!-- Кнопка удалить -->
+                    <form action="{{ url_for('admin.delete_tour', id=tour.id) }}" method="POST"
+                          onsubmit="return confirm('Удалить тур {{ tour.title }}?');"
+                          style="position: absolute; bottom: 15px; right: 30px;">
+                        <button type="submit" class="btn btn-outline-danger btn-sm rounded-circle" title="Удалить тур">
+                            <i class="fas fa-trash-alt"></i>
+                        </button>
+                    </form>
+                    {% endif %}
+                </div>
+            </div>
+        </div>
+    </div>
+    {% endfor %}
+</div>
+{% else %}
+<div class="alert alert-info"><i class="fas fa-info-circle me-2"></i>Ничего не найдено по запросу.</div>
+{% endif %}
+{% endblock %}
+
+{% block styles %}
+<style>
+    .btn-outline-secondary {
+        color: #A79DFD;
+        border-color: #A79DFD;
+    }
+    .btn-outline-secondary:hover {
+        background-color: #A79DFD;
+        color: #F6F1EE;
+    }
+    .btn-outline-danger {
+        color: #E5662F;
+        border-color: #E5662F;
+    }
+    .btn-outline-danger:hover {
+        background-color: #E5662F;
+        color: #F6F1EE;
+    }
+    /* Анимации карточек */
+    .card:hover {
+        transform: translateY(-5px);
+        transition: all 0.3s ease;
+        box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+    }
+
+    .carousel-item img {
+        height: 200px;
+        object-fit: cover;
+        width: 100%;
+    }
+
+    .btn:hover {
+        transform: translateY(-2px);
+        transition: all 0.2s ease;
+    }
+</style>
+{% endblock %}

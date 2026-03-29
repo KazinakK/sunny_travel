@@ -1,0 +1,131 @@
+﻿{% extends 'base.html' %}
+{% block title %}Админ-панель – Sunny Travel{% endblock %}
+{% block content %}
+<style>
+    h1, h5 {
+        color: #001F3E;
+    }
+    .table-light {
+        background-color: #A79DFD;
+        color: #F6F1EE;
+    }
+    .table {
+        --bs-table-bg: #F6F1EE;
+        --bs-table-color: #001F3E;
+    }
+    .form-select {
+        border-color: #A79DFD;
+    }
+    .form-select:focus {
+        border-color: #001F3E;
+        box-shadow: 0 0 0 0.25rem rgba(167, 157, 253, 0.25);
+    }
+    .btn-danger {
+        background-color: #E5662F;
+        border-color: #E5662F;
+    }
+    .btn-danger:hover {
+        background-color: #c95528;
+        border-color: #c95528;
+    }
+    .btn-outline-danger {
+        color: #E5662F;
+        border-color: #E5662F;
+    }
+    .btn-outline-danger:hover {
+        background-color: #E5662F;
+        color: #F6F1EE;
+    }
+</style>
+<div class="row mb-4">
+    <div class="col-md-12">
+        <h1><i class="fas fa-cogs me-2"></i>Админ-панель</h1>
+        <p class="text-muted">Добавление и управление туристическими турами</p>
+    </div>
+</div>
+
+<div class="row">
+    <div class="col-md-6">
+        <h5>Добавленные туры</h5>
+        <div class="table-responsive">
+            <table class="table table-hover align-middle">
+                <thead class="table-light">
+                    <tr>
+                        <th>Название</th>
+                        <th>Даты</th>
+                        <th>Город</th>
+                        <th>Цена</th>
+                        <th>Удалить</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    {% for tour in tours %}
+                    <tr>
+                        <td>{{ tour.title }}</td>
+                        <td>{{ tour.start_date }} — {{ tour.end_date }}</td>
+                        <td>{{ tour.city }}</td>
+                        <td>{{ tour.price }} ₽</td>
+                        <td>
+                            <form method="POST" action="{{ url_for('admin.delete_tour', id=tour.id) }}" onsubmit="return confirm('Вы уверены, что хотите удалить этот тур?');">
+                                <button type="submit" class="btn btn-danger btn-sm">Удалить</button>
+                            </form>
+                        </td>
+                    </tr>
+                    {% endfor %}
+                </tbody>
+            </table>
+        </div>
+    </div>
+    {% if current_user.is_admin %}
+    <div class="col-md-6">
+        <h5>Пользователи</h5>
+        <div class="table-responsive">
+            <table class="table table-hover align-middle">
+                <thead class="table-light">
+                    <tr>
+                        <th>Имя</th>
+                        <th>Email</th>
+                        <th>Роль</th>
+                        <th>Зарегистрирован</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    {% for user in users %}
+                    <tr>
+                        <td>{{ user.username }}</td>
+                        <td>{{ user.email }}</td>
+                        <td>
+                            {% if user.id != current_user.id %}
+                            <form method="POST" action="{{ url_for('admin.update_role', user_id=user.id) }}">
+                                <select name="role" class="form-select form-select-sm" onchange="this.form.submit()">
+                                    <option value="user" {{ 'selected' if user.role == 'user' else '' }}>Пользователь</option>
+                                    <option value="manager" {{ 'selected' if user.role == 'manager' else '' }}>Менеджер</option>
+                                    <option value="admin" {{ 'selected' if user.role == 'admin' else '' }}>Администратор</option>
+                                </select>
+                            </form>
+                            {% else %}
+                            <span class="badge bg-danger">Вы ({{ user.role }})</span>
+                            {% endif %}
+                        </td>
+                        <td>{{ user.created_at.strftime('%d.%m.%Y') if user.created_at else '—' }}</td>
+                        <td>
+                            {% if user.id != current_user.id %}
+                            <form method="POST" action="{{ url_for('admin.delete_user', id=user.id) }}" onsubmit="return confirm('Удалить пользователя {{ user.username }}?');">
+                                <button type="submit" class="btn btn-sm btn-outline-danger">
+                                    <i class="fas fa-trash-alt"></i> Удалить
+                                </button>
+                            </form>
+                            {% else %}
+                            <span class="text-muted">Вы</span>
+                            {% endif %}
+                        </td>
+
+                    </tr>
+                    {% endfor %}
+                </tbody>
+            </table>
+        </div>
+    </div>
+    {% endif %}
+</div>
+{% endblock %}

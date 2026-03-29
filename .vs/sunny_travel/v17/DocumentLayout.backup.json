@@ -1,0 +1,343 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Pavel\\Desktop\\\u041A\u0443\u0440\u0441\u043E\u0432\u044B\u0435\\sunny_travel\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E1A448BD-759A-477D-B977-DCDF0D717E01}|sunny_travel.pyproj|C:\\Users\\Pavel\\Desktop\\\u041A\u0443\u0440\u0441\u043E\u0432\u044B\u0435\\sunny_travel\\app\\views\\auth.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{E1A448BD-759A-477D-B977-DCDF0D717E01}|sunny_travel.pyproj|solutionrelative:app\\views\\auth.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1A448BD-759A-477D-B977-DCDF0D717E01}|sunny_travel.pyproj|C:\\Users\\Pavel\\Desktop\\\u041A\u0443\u0440\u0441\u043E\u0432\u044B\u0435\\sunny_travel\\app\\views\\search.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{E1A448BD-759A-477D-B977-DCDF0D717E01}|sunny_travel.pyproj|solutionrelative:app\\views\\search.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1A448BD-759A-477D-B977-DCDF0D717E01}|sunny_travel.pyproj|C:\\Users\\Pavel\\Desktop\\\u041A\u0443\u0440\u0441\u043E\u0432\u044B\u0435\\sunny_travel\\app\\views\\tour.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{E1A448BD-759A-477D-B977-DCDF0D717E01}|sunny_travel.pyproj|solutionrelative:app\\views\\tour.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1A448BD-759A-477D-B977-DCDF0D717E01}|sunny_travel.pyproj|C:\\Users\\Pavel\\Desktop\\\u041A\u0443\u0440\u0441\u043E\u0432\u044B\u0435\\sunny_travel\\app\\views\\admin.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{E1A448BD-759A-477D-B977-DCDF0D717E01}|sunny_travel.pyproj|solutionrelative:app\\views\\admin.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1A448BD-759A-477D-B977-DCDF0D717E01}|sunny_travel.pyproj|C:\\Users\\Pavel\\Desktop\\\u041A\u0443\u0440\u0441\u043E\u0432\u044B\u0435\\sunny_travel\\app\\views\\main.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{E1A448BD-759A-477D-B977-DCDF0D717E01}|sunny_travel.pyproj|solutionrelative:app\\views\\main.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1A448BD-759A-477D-B977-DCDF0D717E01}|sunny_travel.pyproj|C:\\Users\\Pavel\\Desktop\\\u041A\u0443\u0440\u0441\u043E\u0432\u044B\u0435\\sunny_travel\\app\\forms.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{E1A448BD-759A-477D-B977-DCDF0D717E01}|sunny_travel.pyproj|solutionrelative:app\\forms.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1A448BD-759A-477D-B977-DCDF0D717E01}|sunny_travel.pyproj|C:\\Users\\Pavel\\Desktop\\\u041A\u0443\u0440\u0441\u043E\u0432\u044B\u0435\\sunny_travel\\app\\templates\\search.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E1A448BD-759A-477D-B977-DCDF0D717E01}|sunny_travel.pyproj|solutionrelative:app\\templates\\search.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1A448BD-759A-477D-B977-DCDF0D717E01}|sunny_travel.pyproj|C:\\Users\\Pavel\\Desktop\\\u041A\u0443\u0440\u0441\u043E\u0432\u044B\u0435\\sunny_travel\\app\\templates\\base.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E1A448BD-759A-477D-B977-DCDF0D717E01}|sunny_travel.pyproj|solutionrelative:app\\templates\\base.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1A448BD-759A-477D-B977-DCDF0D717E01}|sunny_travel.pyproj|C:\\Users\\Pavel\\Desktop\\\u041A\u0443\u0440\u0441\u043E\u0432\u044B\u0435\\sunny_travel\\app\\templates\\admin.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E1A448BD-759A-477D-B977-DCDF0D717E01}|sunny_travel.pyproj|solutionrelative:app\\templates\\admin.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1A448BD-759A-477D-B977-DCDF0D717E01}|sunny_travel.pyproj|C:\\Users\\Pavel\\Desktop\\\u041A\u0443\u0440\u0441\u043E\u0432\u044B\u0435\\sunny_travel\\app\\templates\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E1A448BD-759A-477D-B977-DCDF0D717E01}|sunny_travel.pyproj|solutionrelative:app\\templates\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1A448BD-759A-477D-B977-DCDF0D717E01}|sunny_travel.pyproj|C:\\Users\\Pavel\\Desktop\\\u041A\u0443\u0440\u0441\u043E\u0432\u044B\u0435\\sunny_travel\\app\\templates\\edit_tour.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E1A448BD-759A-477D-B977-DCDF0D717E01}|sunny_travel.pyproj|solutionrelative:app\\templates\\edit_tour.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1A448BD-759A-477D-B977-DCDF0D717E01}|sunny_travel.pyproj|C:\\Users\\Pavel\\Desktop\\\u041A\u0443\u0440\u0441\u043E\u0432\u044B\u0435\\sunny_travel\\app\\templates\\tour\\detail.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E1A448BD-759A-477D-B977-DCDF0D717E01}|sunny_travel.pyproj|solutionrelative:app\\templates\\tour\\detail.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1A448BD-759A-477D-B977-DCDF0D717E01}|sunny_travel.pyproj|C:\\Users\\Pavel\\Desktop\\\u041A\u0443\u0440\u0441\u043E\u0432\u044B\u0435\\sunny_travel\\app\\models.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{E1A448BD-759A-477D-B977-DCDF0D717E01}|sunny_travel.pyproj|solutionrelative:app\\models.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1A448BD-759A-477D-B977-DCDF0D717E01}|sunny_travel.pyproj|C:\\Users\\Pavel\\Desktop\\\u041A\u0443\u0440\u0441\u043E\u0432\u044B\u0435\\sunny_travel\\app\\__init__.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{E1A448BD-759A-477D-B977-DCDF0D717E01}|sunny_travel.pyproj|solutionrelative:app\\__init__.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1A448BD-759A-477D-B977-DCDF0D717E01}|sunny_travel.pyproj|C:\\Users\\Pavel\\Desktop\\\u041A\u0443\u0440\u0441\u043E\u0432\u044B\u0435\\sunny_travel\\app\\static\\css\\style.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{E1A448BD-759A-477D-B977-DCDF0D717E01}|sunny_travel.pyproj|solutionrelative:app\\static\\css\\style.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1A448BD-759A-477D-B977-DCDF0D717E01}|sunny_travel.pyproj|C:\\Users\\Pavel\\Desktop\\\u041A\u0443\u0440\u0441\u043E\u0432\u044B\u0435\\sunny_travel\\app\\templates\\dashboard.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E1A448BD-759A-477D-B977-DCDF0D717E01}|sunny_travel.pyproj|solutionrelative:app\\templates\\dashboard.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1A448BD-759A-477D-B977-DCDF0D717E01}|sunny_travel.pyproj|C:\\Users\\Pavel\\Desktop\\\u041A\u0443\u0440\u0441\u043E\u0432\u044B\u0435\\sunny_travel\\app\\templates\\add_tour.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E1A448BD-759A-477D-B977-DCDF0D717E01}|sunny_travel.pyproj|solutionrelative:app\\templates\\add_tour.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1A448BD-759A-477D-B977-DCDF0D717E01}|sunny_travel.pyproj|C:\\Users\\Pavel\\Desktop\\\u041A\u0443\u0440\u0441\u043E\u0432\u044B\u0435\\sunny_travel\\app\\templates\\register.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E1A448BD-759A-477D-B977-DCDF0D717E01}|sunny_travel.pyproj|solutionrelative:app\\templates\\register.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1A448BD-759A-477D-B977-DCDF0D717E01}|sunny_travel.pyproj|C:\\Users\\Pavel\\Desktop\\\u041A\u0443\u0440\u0441\u043E\u0432\u044B\u0435\\sunny_travel\\app\\templates\\login.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E1A448BD-759A-477D-B977-DCDF0D717E01}|sunny_travel.pyproj|solutionrelative:app\\templates\\login.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 10,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "edit_tour.html",
+              "DocumentMoniker": "C:\\Users\\Pavel\\Desktop\\\u041A\u0443\u0440\u0441\u043E\u0432\u044B\u0435\\sunny_travel\\app\\templates\\edit_tour.html",
+              "RelativeDocumentMoniker": "app\\templates\\edit_tour.html",
+              "ToolTip": "C:\\Users\\Pavel\\Desktop\\\u041A\u0443\u0440\u0441\u043E\u0432\u044B\u0435\\sunny_travel\\app\\templates\\edit_tour.html",
+              "RelativeToolTip": "app\\templates\\edit_tour.html",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2025-05-14T17:12:56.721Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "search.html",
+              "DocumentMoniker": "C:\\Users\\Pavel\\Desktop\\\u041A\u0443\u0440\u0441\u043E\u0432\u044B\u0435\\sunny_travel\\app\\templates\\search.html",
+              "RelativeDocumentMoniker": "app\\templates\\search.html",
+              "ToolTip": "C:\\Users\\Pavel\\Desktop\\\u041A\u0443\u0440\u0441\u043E\u0432\u044B\u0435\\sunny_travel\\app\\templates\\search.html",
+              "RelativeToolTip": "app\\templates\\search.html",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAABeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2025-05-11T12:54:25.262Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "tour.py",
+              "DocumentMoniker": "C:\\Users\\Pavel\\Desktop\\\u041A\u0443\u0440\u0441\u043E\u0432\u044B\u0435\\sunny_travel\\app\\views\\tour.py",
+              "RelativeDocumentMoniker": "app\\views\\tour.py",
+              "ToolTip": "C:\\Users\\Pavel\\Desktop\\\u041A\u0443\u0440\u0441\u043E\u0432\u044B\u0435\\sunny_travel\\app\\views\\tour.py",
+              "RelativeToolTip": "app\\views\\tour.py",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFsAAAAmAAAAAAAAAA==",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAGSSURBVDhPrZPBauJgFIU/J6HqEEUcEaUmINpFRSYP4E7XPoIg7vo4LmTW\u002Bgq\u002BgIJdFOKmoEXqasLoRgYpJlWceGeTFJvObNoeuJv7n3Puf/nPDx\u002BBiERCLQW4BKKhfoAD8AvwwgcAJnALPAHP/6knn2OGxRfAHSDnlUgkJB6Pv\u002Br5dedrCFYwgAfgK4CiKNRqNcrlMpPJhN1ux2q1Oh/oAtfAz8DgCrgHYpVKhXa7TS6XYz6fY1kWuq5zOByYTqcsFguAPfAdeAwcr/wdpV6vy3A4FMdxRETE8zw5Ho/iuq50Op1ghWdfg\u002BIbfANuAFXTNGazGZZlkUwmyefz7Pd7xuMxvV6P7XYL8Af4Afz\u002BElwhgKqqeJ7HcrlkMBhg2zabzYZut4vrumE6bww0TaNUKlGtVikWi0QiEWzbRtd1UqlUmP7WYL1eYxgGpmlSKBQ4nU6k02kajQaqqobpLzAAJ3jnaDQqzWZT\u002Bv2\u002BjEYjabVaEovFznPg\u002BJoX/DNImUxGstlsOESvgnSOd0X5Uz/Tu/AX5GaztDWCToIAAAAASUVORK5CYII=",
+              "WhenOpened": "2025-05-13T15:30:27.949Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "forms.py",
+              "DocumentMoniker": "C:\\Users\\Pavel\\Desktop\\\u041A\u0443\u0440\u0441\u043E\u0432\u044B\u0435\\sunny_travel\\app\\forms.py",
+              "RelativeDocumentMoniker": "app\\forms.py",
+              "ToolTip": "C:\\Users\\Pavel\\Desktop\\\u041A\u0443\u0440\u0441\u043E\u0432\u044B\u0435\\sunny_travel\\app\\forms.py",
+              "RelativeToolTip": "app\\forms.py",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAGSSURBVDhPrZPBauJgFIU/J6HqEEUcEaUmINpFRSYP4E7XPoIg7vo4LmTW\u002Bgq\u002BgIJdFOKmoEXqasLoRgYpJlWceGeTFJvObNoeuJv7n3Puf/nPDx\u002BBiERCLQW4BKKhfoAD8AvwwgcAJnALPAHP/6knn2OGxRfAHSDnlUgkJB6Pv\u002Br5dedrCFYwgAfgK4CiKNRqNcrlMpPJhN1ux2q1Oh/oAtfAz8DgCrgHYpVKhXa7TS6XYz6fY1kWuq5zOByYTqcsFguAPfAdeAwcr/wdpV6vy3A4FMdxRETE8zw5Ho/iuq50Op1ghWdfg\u002BIbfANuAFXTNGazGZZlkUwmyefz7Pd7xuMxvV6P7XYL8Af4Afz\u002BElwhgKqqeJ7HcrlkMBhg2zabzYZut4vrumE6bww0TaNUKlGtVikWi0QiEWzbRtd1UqlUmP7WYL1eYxgGpmlSKBQ4nU6k02kajQaqqobpLzAAJ3jnaDQqzWZT\u002Bv2\u002BjEYjabVaEovFznPg\u002BJoX/DNImUxGstlsOESvgnSOd0X5Uz/Tu/AX5GaztDWCToIAAAAASUVORK5CYII=",
+              "WhenOpened": "2025-05-11T18:44:15.703Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "base.html",
+              "DocumentMoniker": "C:\\Users\\Pavel\\Desktop\\\u041A\u0443\u0440\u0441\u043E\u0432\u044B\u0435\\sunny_travel\\app\\templates\\base.html",
+              "RelativeDocumentMoniker": "app\\templates\\base.html",
+              "ToolTip": "C:\\Users\\Pavel\\Desktop\\\u041A\u0443\u0440\u0441\u043E\u0432\u044B\u0435\\sunny_travel\\app\\templates\\base.html",
+              "RelativeToolTip": "app\\templates\\base.html",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAADYAAABiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2025-05-11T12:50:53.494Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "index.html",
+              "DocumentMoniker": "C:\\Users\\Pavel\\Desktop\\\u041A\u0443\u0440\u0441\u043E\u0432\u044B\u0435\\sunny_travel\\app\\templates\\index.html",
+              "RelativeDocumentMoniker": "app\\templates\\index.html",
+              "ToolTip": "C:\\Users\\Pavel\\Desktop\\\u041A\u0443\u0440\u0441\u043E\u0432\u044B\u0435\\sunny_travel\\app\\templates\\index.html",
+              "RelativeToolTip": "app\\templates\\index.html",
+              "ViewState": "AgIAACMAAAAAAAAAAAAYwDwAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2025-05-11T12:51:05.714Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "admin.html",
+              "DocumentMoniker": "C:\\Users\\Pavel\\Desktop\\\u041A\u0443\u0440\u0441\u043E\u0432\u044B\u0435\\sunny_travel\\app\\templates\\admin.html",
+              "RelativeDocumentMoniker": "app\\templates\\admin.html",
+              "ToolTip": "C:\\Users\\Pavel\\Desktop\\\u041A\u0443\u0440\u0441\u043E\u0432\u044B\u0435\\sunny_travel\\app\\templates\\admin.html",
+              "RelativeToolTip": "app\\templates\\admin.html",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEoAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2025-05-11T12:53:29.989Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "admin.py",
+              "DocumentMoniker": "C:\\Users\\Pavel\\Desktop\\\u041A\u0443\u0440\u0441\u043E\u0432\u044B\u0435\\sunny_travel\\app\\views\\admin.py",
+              "RelativeDocumentMoniker": "app\\views\\admin.py",
+              "ToolTip": "C:\\Users\\Pavel\\Desktop\\\u041A\u0443\u0440\u0441\u043E\u0432\u044B\u0435\\sunny_travel\\app\\views\\admin.py",
+              "RelativeToolTip": "app\\views\\admin.py",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAFcAAAAAAAAAAAAAAA==",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAGSSURBVDhPrZPBauJgFIU/J6HqEEUcEaUmINpFRSYP4E7XPoIg7vo4LmTW\u002Bgq\u002BgIJdFOKmoEXqasLoRgYpJlWceGeTFJvObNoeuJv7n3Puf/nPDx\u002BBiERCLQW4BKKhfoAD8AvwwgcAJnALPAHP/6knn2OGxRfAHSDnlUgkJB6Pv\u002Br5dedrCFYwgAfgK4CiKNRqNcrlMpPJhN1ux2q1Oh/oAtfAz8DgCrgHYpVKhXa7TS6XYz6fY1kWuq5zOByYTqcsFguAPfAdeAwcr/wdpV6vy3A4FMdxRETE8zw5Ho/iuq50Op1ghWdfg\u002BIbfANuAFXTNGazGZZlkUwmyefz7Pd7xuMxvV6P7XYL8Af4Afz\u002BElwhgKqqeJ7HcrlkMBhg2zabzYZut4vrumE6bww0TaNUKlGtVikWi0QiEWzbRtd1UqlUmP7WYL1eYxgGpmlSKBQ4nU6k02kajQaqqobpLzAAJ3jnaDQqzWZT\u002Bv2\u002BjEYjabVaEovFznPg\u002BJoX/DNImUxGstlsOESvgnSOd0X5Uz/Tu/AX5GaztDWCToIAAAAASUVORK5CYII=",
+              "WhenOpened": "2025-05-11T19:00:32.967Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "search.py",
+              "DocumentMoniker": "C:\\Users\\Pavel\\Desktop\\\u041A\u0443\u0440\u0441\u043E\u0432\u044B\u0435\\sunny_travel\\app\\views\\search.py",
+              "RelativeDocumentMoniker": "app\\views\\search.py",
+              "ToolTip": "C:\\Users\\Pavel\\Desktop\\\u041A\u0443\u0440\u0441\u043E\u0432\u044B\u0435\\sunny_travel\\app\\views\\search.py",
+              "RelativeToolTip": "app\\views\\search.py",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAcAAAAAAAAAA==",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAGSSURBVDhPrZPBauJgFIU/J6HqEEUcEaUmINpFRSYP4E7XPoIg7vo4LmTW\u002Bgq\u002BgIJdFOKmoEXqasLoRgYpJlWceGeTFJvObNoeuJv7n3Puf/nPDx\u002BBiERCLQW4BKKhfoAD8AvwwgcAJnALPAHP/6knn2OGxRfAHSDnlUgkJB6Pv\u002Br5dedrCFYwgAfgK4CiKNRqNcrlMpPJhN1ux2q1Oh/oAtfAz8DgCrgHYpVKhXa7TS6XYz6fY1kWuq5zOByYTqcsFguAPfAdeAwcr/wdpV6vy3A4FMdxRETE8zw5Ho/iuq50Op1ghWdfg\u002BIbfANuAFXTNGazGZZlkUwmyefz7Pd7xuMxvV6P7XYL8Af4Afz\u002BElwhgKqqeJ7HcrlkMBhg2zabzYZut4vrumE6bww0TaNUKlGtVikWi0QiEWzbRtd1UqlUmP7WYL1eYxgGpmlSKBQ4nU6k02kajQaqqobpLzAAJ3jnaDQqzWZT\u002Bv2\u002BjEYjabVaEovFznPg\u002BJoX/DNImUxGstlsOESvgnSOd0X5Uz/Tu/AX5GaztDWCToIAAAAASUVORK5CYII=",
+              "WhenOpened": "2025-05-11T11:58:03.713Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "main.py",
+              "DocumentMoniker": "C:\\Users\\Pavel\\Desktop\\\u041A\u0443\u0440\u0441\u043E\u0432\u044B\u0435\\sunny_travel\\app\\views\\main.py",
+              "RelativeDocumentMoniker": "app\\views\\main.py",
+              "ToolTip": "C:\\Users\\Pavel\\Desktop\\\u041A\u0443\u0440\u0441\u043E\u0432\u044B\u0435\\sunny_travel\\app\\views\\main.py",
+              "RelativeToolTip": "app\\views\\main.py",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAiAAAAAAAAAA==",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAGSSURBVDhPrZPBauJgFIU/J6HqEEUcEaUmINpFRSYP4E7XPoIg7vo4LmTW\u002Bgq\u002BgIJdFOKmoEXqasLoRgYpJlWceGeTFJvObNoeuJv7n3Puf/nPDx\u002BBiERCLQW4BKKhfoAD8AvwwgcAJnALPAHP/6knn2OGxRfAHSDnlUgkJB6Pv\u002Br5dedrCFYwgAfgK4CiKNRqNcrlMpPJhN1ux2q1Oh/oAtfAz8DgCrgHYpVKhXa7TS6XYz6fY1kWuq5zOByYTqcsFguAPfAdeAwcr/wdpV6vy3A4FMdxRETE8zw5Ho/iuq50Op1ghWdfg\u002BIbfANuAFXTNGazGZZlkUwmyefz7Pd7xuMxvV6P7XYL8Af4Afz\u002BElwhgKqqeJ7HcrlkMBhg2zabzYZut4vrumE6bww0TaNUKlGtVikWi0QiEWzbRtd1UqlUmP7WYL1eYxgGpmlSKBQ4nU6k02kajQaqqobpLzAAJ3jnaDQqzWZT\u002Bv2\u002BjEYjabVaEovFznPg\u002BJoX/DNImUxGstlsOESvgnSOd0X5Uz/Tu/AX5GaztDWCToIAAAAASUVORK5CYII=",
+              "WhenOpened": "2025-05-11T12:57:24.214Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "auth.py",
+              "DocumentMoniker": "C:\\Users\\Pavel\\Desktop\\\u041A\u0443\u0440\u0441\u043E\u0432\u044B\u0435\\sunny_travel\\app\\views\\auth.py",
+              "RelativeDocumentMoniker": "app\\views\\auth.py",
+              "ToolTip": "C:\\Users\\Pavel\\Desktop\\\u041A\u0443\u0440\u0441\u043E\u0432\u044B\u0435\\sunny_travel\\app\\views\\auth.py",
+              "RelativeToolTip": "app\\views\\auth.py",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAA2AAAAAAAAAA==",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAGSSURBVDhPrZPBauJgFIU/J6HqEEUcEaUmINpFRSYP4E7XPoIg7vo4LmTW\u002Bgq\u002BgIJdFOKmoEXqasLoRgYpJlWceGeTFJvObNoeuJv7n3Puf/nPDx\u002BBiERCLQW4BKKhfoAD8AvwwgcAJnALPAHP/6knn2OGxRfAHSDnlUgkJB6Pv\u002Br5dedrCFYwgAfgK4CiKNRqNcrlMpPJhN1ux2q1Oh/oAtfAz8DgCrgHYpVKhXa7TS6XYz6fY1kWuq5zOByYTqcsFguAPfAdeAwcr/wdpV6vy3A4FMdxRETE8zw5Ho/iuq50Op1ghWdfg\u002BIbfANuAFXTNGazGZZlkUwmyefz7Pd7xuMxvV6P7XYL8Af4Afz\u002BElwhgKqqeJ7HcrlkMBhg2zabzYZut4vrumE6bww0TaNUKlGtVikWi0QiEWzbRtd1UqlUmP7WYL1eYxgGpmlSKBQ4nU6k02kajQaqqobpLzAAJ3jnaDQqzWZT\u002Bv2\u002BjEYjabVaEovFznPg\u002BJoX/DNImUxGstlsOESvgnSOd0X5Uz/Tu/AX5GaztDWCToIAAAAASUVORK5CYII=",
+              "WhenOpened": "2025-05-11T12:01:49.077Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "detail.html",
+              "DocumentMoniker": "C:\\Users\\Pavel\\Desktop\\\u041A\u0443\u0440\u0441\u043E\u0432\u044B\u0435\\sunny_travel\\app\\templates\\tour\\detail.html",
+              "RelativeDocumentMoniker": "app\\templates\\tour\\detail.html",
+              "ToolTip": "C:\\Users\\Pavel\\Desktop\\\u041A\u0443\u0440\u0441\u043E\u0432\u044B\u0435\\sunny_travel\\app\\templates\\tour\\detail.html",
+              "RelativeToolTip": "app\\templates\\tour\\detail.html",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAG0AAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2025-05-13T17:52:06.105Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "models.py",
+              "DocumentMoniker": "C:\\Users\\Pavel\\Desktop\\\u041A\u0443\u0440\u0441\u043E\u0432\u044B\u0435\\sunny_travel\\app\\models.py",
+              "RelativeDocumentMoniker": "app\\models.py",
+              "ToolTip": "C:\\Users\\Pavel\\Desktop\\\u041A\u0443\u0440\u0441\u043E\u0432\u044B\u0435\\sunny_travel\\app\\models.py",
+              "RelativeToolTip": "app\\models.py",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEwAAAAYAAAAAAAAAA==",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAGSSURBVDhPrZPBauJgFIU/J6HqEEUcEaUmINpFRSYP4E7XPoIg7vo4LmTW\u002Bgq\u002BgIJdFOKmoEXqasLoRgYpJlWceGeTFJvObNoeuJv7n3Puf/nPDx\u002BBiERCLQW4BKKhfoAD8AvwwgcAJnALPAHP/6knn2OGxRfAHSDnlUgkJB6Pv\u002Br5dedrCFYwgAfgK4CiKNRqNcrlMpPJhN1ux2q1Oh/oAtfAz8DgCrgHYpVKhXa7TS6XYz6fY1kWuq5zOByYTqcsFguAPfAdeAwcr/wdpV6vy3A4FMdxRETE8zw5Ho/iuq50Op1ghWdfg\u002BIbfANuAFXTNGazGZZlkUwmyefz7Pd7xuMxvV6P7XYL8Af4Afz\u002BElwhgKqqeJ7HcrlkMBhg2zabzYZut4vrumE6bww0TaNUKlGtVikWi0QiEWzbRtd1UqlUmP7WYL1eYxgGpmlSKBQ4nU6k02kajQaqqobpLzAAJ3jnaDQqzWZT\u002Bv2\u002BjEYjabVaEovFznPg\u002BJoX/DNImUxGstlsOESvgnSOd0X5Uz/Tu/AX5GaztDWCToIAAAAASUVORK5CYII=",
+              "WhenOpened": "2025-05-12T07:54:18.117Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "__init__.py (app)",
+              "DocumentMoniker": "C:\\Users\\Pavel\\Desktop\\\u041A\u0443\u0440\u0441\u043E\u0432\u044B\u0435\\sunny_travel\\app\\__init__.py",
+              "RelativeDocumentMoniker": "app\\__init__.py",
+              "ToolTip": "C:\\Users\\Pavel\\Desktop\\\u041A\u0443\u0440\u0441\u043E\u0432\u044B\u0435\\sunny_travel\\app\\__init__.py",
+              "RelativeToolTip": "app\\__init__.py",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAfAAAAAAAAAA==",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAGSSURBVDhPrZPBauJgFIU/J6HqEEUcEaUmINpFRSYP4E7XPoIg7vo4LmTW\u002Bgq\u002BgIJdFOKmoEXqasLoRgYpJlWceGeTFJvObNoeuJv7n3Puf/nPDx\u002BBiERCLQW4BKKhfoAD8AvwwgcAJnALPAHP/6knn2OGxRfAHSDnlUgkJB6Pv\u002Br5dedrCFYwgAfgK4CiKNRqNcrlMpPJhN1ux2q1Oh/oAtfAz8DgCrgHYpVKhXa7TS6XYz6fY1kWuq5zOByYTqcsFguAPfAdeAwcr/wdpV6vy3A4FMdxRETE8zw5Ho/iuq50Op1ghWdfg\u002BIbfANuAFXTNGazGZZlkUwmyefz7Pd7xuMxvV6P7XYL8Af4Afz\u002BElwhgKqqeJ7HcrlkMBhg2zabzYZut4vrumE6bww0TaNUKlGtVikWi0QiEWzbRtd1UqlUmP7WYL1eYxgGpmlSKBQ4nU6k02kajQaqqobpLzAAJ3jnaDQqzWZT\u002Bv2\u002BjEYjabVaEovFznPg\u002BJoX/DNImUxGstlsOESvgnSOd0X5Uz/Tu/AX5GaztDWCToIAAAAASUVORK5CYII=",
+              "WhenOpened": "2025-05-11T11:58:58.278Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "style.css",
+              "DocumentMoniker": "C:\\Users\\Pavel\\Desktop\\\u041A\u0443\u0440\u0441\u043E\u0432\u044B\u0435\\sunny_travel\\app\\static\\css\\style.css",
+              "RelativeDocumentMoniker": "app\\static\\css\\style.css",
+              "ToolTip": "C:\\Users\\Pavel\\Desktop\\\u041A\u0443\u0440\u0441\u043E\u0432\u044B\u0435\\sunny_travel\\app\\static\\css\\style.css",
+              "RelativeToolTip": "app\\static\\css\\style.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAH4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-05-13T21:07:08.254Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "dashboard.html",
+              "DocumentMoniker": "C:\\Users\\Pavel\\Desktop\\\u041A\u0443\u0440\u0441\u043E\u0432\u044B\u0435\\sunny_travel\\app\\templates\\dashboard.html",
+              "RelativeDocumentMoniker": "app\\templates\\dashboard.html",
+              "ToolTip": "C:\\Users\\Pavel\\Desktop\\\u041A\u0443\u0440\u0441\u043E\u0432\u044B\u0435\\sunny_travel\\app\\templates\\dashboard.html",
+              "RelativeToolTip": "app\\templates\\dashboard.html",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2025-05-11T12:53:07.094Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "add_tour.html",
+              "DocumentMoniker": "C:\\Users\\Pavel\\Desktop\\\u041A\u0443\u0440\u0441\u043E\u0432\u044B\u0435\\sunny_travel\\app\\templates\\add_tour.html",
+              "RelativeDocumentMoniker": "app\\templates\\add_tour.html",
+              "ToolTip": "C:\\Users\\Pavel\\Desktop\\\u041A\u0443\u0440\u0441\u043E\u0432\u044B\u0435\\sunny_travel\\app\\templates\\add_tour.html",
+              "RelativeToolTip": "app\\templates\\add_tour.html",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2025-05-11T12:56:07.802Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "register.html",
+              "DocumentMoniker": "C:\\Users\\Pavel\\Desktop\\\u041A\u0443\u0440\u0441\u043E\u0432\u044B\u0435\\sunny_travel\\app\\templates\\register.html",
+              "RelativeDocumentMoniker": "app\\templates\\register.html",
+              "ToolTip": "C:\\Users\\Pavel\\Desktop\\\u041A\u0443\u0440\u0441\u043E\u0432\u044B\u0435\\sunny_travel\\app\\templates\\register.html",
+              "RelativeToolTip": "app\\templates\\register.html",
+              "ViewState": "AgIAABEAAAAAAAAAAAAYwDQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2025-05-11T12:52:53.687Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "login.html",
+              "DocumentMoniker": "C:\\Users\\Pavel\\Desktop\\\u041A\u0443\u0440\u0441\u043E\u0432\u044B\u0435\\sunny_travel\\app\\templates\\login.html",
+              "RelativeDocumentMoniker": "app\\templates\\login.html",
+              "ToolTip": "C:\\Users\\Pavel\\Desktop\\\u041A\u0443\u0440\u0441\u043E\u0432\u044B\u0435\\sunny_travel\\app\\templates\\login.html",
+              "RelativeToolTip": "app\\templates\\login.html",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAYwCoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2025-05-11T12:03:12.777Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

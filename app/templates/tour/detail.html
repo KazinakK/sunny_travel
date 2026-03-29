@@ -1,0 +1,248 @@
+﻿{% extends 'base.html' %}
+{% block title %}{{ tour.title }} | Sunny Travel{% endblock %}
+
+{% block content %}
+<div class="row justify-content-center align-items-start mt-4">
+    <!-- Левая колонка: Карусель с изображениями тура -->
+    <div class="col-md-6">
+        {% if tour.images %}
+        <div id="tourCarousel" class="carousel slide mb-4 shadow" data-bs-ride="carousel">
+            <div class="carousel-inner rounded">
+                {% for image in tour.images.split(',') %}
+                <div class="carousel-item {% if loop.first %}active{% endif %}">
+                    <img src="{{ url_for('static', filename='uploads/' ~ image) }}"
+                         class="d-block w-100" style="max-height: 600px; object-fit: cover;" alt="{{ tour.title }}">
+                </div>
+                {% endfor %}
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#tourCarousel" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon"></span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#tourCarousel" data-bs-slide="next">
+                <span class="carousel-control-next-icon"></span>
+            </button>
+        </div>
+        {% endif %}
+    </div>
+
+    <!-- Правая колонка: Основная информация о туре -->
+    <div class="col-md-6">
+        <h2 class="text-primary fw-bold mb-3" style="color: #001F3E;">
+            <i class="fas fa-map-marked-alt me-2"></i>{{ tour.title }}
+        </h2>
+
+        <!-- Блок с деталями тура -->
+        <div class="tour-details mb-4">
+            <p>
+                <i class="fas fa-globe-europe me-2" style="color: #001F3E;"></i>
+                <strong>Место:</strong> {{ tour.country }}, {{ tour.city }}
+            </p>
+            <p>
+                <i class="fas fa-calendar-alt me-2" style="color: #001F3E;"></i>
+                <strong>Дата:</strong> {{ tour.start_date }} – {{ tour.end_date }}
+            </p>
+            <p>
+                <i class="fas fa-align-left me-2" style="color: #001F3E;"></i>
+                <strong>Описание:</strong> {{ tour.description }}
+            </p>
+            <p>
+                <i class="fas fa-ticket-alt me-2" style="color: #001F3E;"></i>
+                <strong>Свободных мест:</strong> {{ tour.available_slots }}
+            </p>
+            <p class="h4 mt-3" style="color: #E5662F;">
+                <i class="fas fa-money-bill-wave me-2"></i>{{ tour.price }} ₽
+            </p>
+        </div>
+
+        <!-- Блок бронирования -->
+        {% if current_user.is_authenticated %}
+        <div class="card mt-4 shadow-sm" style="border-color: #F6F1EE;">
+            <div class="card-body" style="background-color: #F6F1EE;">
+                <h5 class="card-title" style="color: #001F3E;">
+                    <i class="fas fa-suitcase-rolling me-2"></i>Забронировать тур
+                </h5>
+                <form method="POST">
+                    {{ booking_form.hidden_tag() }}
+                    <div class="mb-3">
+                        {{ booking_form.hidden_tag() }}
+                        {{ booking_form.number_of_people.label }}
+                        {{ booking_form.number_of_people(class="form-control mb-2") }}
+                        {{ booking_form.submit_booking(class="btn btn-success") }}
+                    </div>
+
+                </form>
+            </div>
+        </div>
+        {% else %}
+        <div class="alert alert-info mt-4" style="background-color: #F6F1EE; border-color: #001F3E;">
+            <i class="fas fa-info-circle me-2"></i>Пожалуйста,
+            <a href="{{ url_for('auth.login') }}" style="color: #001F3E;">войдите</a> или
+            <a href="{{ url_for('auth.register') }}" style="color: #001F3E;">зарегистрируйтесь</a>,
+            чтобы забронировать тур.
+        </div>
+        {% endif %}
+    </div>
+</div>
+
+<!-- СЕКЦИЯ: Отзывы -->
+<div class="mt-5">
+    <h3 class="mb-4" style="color: #001F3E;">
+        <i class="fas fa-comments me-2"></i>Отзывы наших клиентов
+    </h3>
+    <p class="text-muted mb-4">Узнайте, что говорят о нас те, кто уже путешествовал с Sunny Travel</p>
+
+    <!-- ОТЗЫВЫ -->
+    {% if reviews %}
+    <div class="row g-4">
+        {% for review in reviews %}
+        <div class="col-md-6">
+            <div class="card h-100 shadow-sm" style="border-color: #F6F1EE;">
+                <div class="card-body">
+                    <div class="d-flex justify-content-between align-items-center mb-3">
+                        <h5 class="card-title mb-0" style="color: #001F3E;">{{ review.user.username }}</h5>
+                        <span class="badge" style="background-color: #F6F1EE; color: #001F3E;">
+                            {{ review.tour.country }}, {{ review.tour.city }}
+                        </span>
+                    </div>
+
+                    <!-- Кнопка удаления отзыва -->
+                    {% if current_user.is_authenticated and (current_user.is_admin or current_user.is_manager or current_user.id == review.user_id) %}
+                    <form method="POST" action="{{ url_for('tour.delete_review', review_id=review.id) }}" onsubmit="return confirm('Вы уверены, что хотите удалить этот отзыв?');">
+                        <button type="submit" class="btn btn-sm btn-outline-danger mt-2 w-100">
+                            <i class="fas fa-trash-alt me-1"></i> Удалить отзыв
+                        </button>
+                    </form>
+                    {% endif %}
+
+                    <!-- Звёзды -->
+                    <div class="star-display mb-2" style="color: #E5662F;">
+                        {% for i in range(1, 6) %}
+                        {% if i <= review.rating %}
+                        <i class="fas fa-star"></i>
+                        {% else %}
+                        <i class="far fa-star"></i>
+                        {% endif %}
+                        {% endfor %}
+                        <span class="ms-2">{{ review.rating }}/5</span>
+                    </div>
+                    <p class="card-text">{{ review.comment }}</p>
+                    <small class="text-muted"><i class="far fa-calendar-alt me-1"></i>{{ review.created_at.strftime('%d.%m.%Y') }}</small>
+                </div>
+            </div>
+        </div>
+        {% endfor %}
+    </div>
+    {% else %}
+    <div class="alert alert-secondary mt-3" style="background-color: #F6F1EE; border-color: #F6F1EE;">
+        <i class="fas fa-info-circle me-2"></i>Пока нет отзывов. Будьте первым!
+    </div>
+    {% endif %}
+
+    <!-- ФОРМА ОТЗЫВА -->
+    {% if current_user.is_authenticated %}
+    <div class="card mt-5 shadow-sm" style="border-color: #F6F1EE;">
+        <div class="card-body" style="background-color: #F6F1EE;">
+            <h5 class="mb-3 text-primary"><i class="fas fa-star me-2"></i>Оставить отзыв</h5>
+            <form method="POST">
+                {{ review_form.hidden_tag() }}
+
+                <!-- Поле оценки (звезды) -->
+                <div class="mb-3">
+                    <label class="form-label">Оценка</label>
+                    <div class="star-rating">
+                        {% for i in range(5, 0, -1) %}
+                        <input type="radio" name="rating" id="star{{ i }}" value="{{ i }}"
+                               {% if review_form.rating.data|int == i %}checked{% endif %}>
+                        <label for="star{{ i }}">&#9733;</label>
+                        {% endfor %}
+                    </div>
+                    {% if review_form.rating.errors %}
+                    <div class="text-danger mt-1">
+                        {% for error in review_form.rating.errors %}
+                        <small>{{ error }}</small>
+                        {% endfor %}
+                    </div>
+                    {% endif %}
+                </div>
+
+                <!-- Поле комментария -->
+                <div class="mb-3">
+                    {{ review_form.comment.label(class="form-label") }}
+                    {{ review_form.comment(class="form-control", rows=3) }}
+                </div>
+
+
+
+                <!-- Кнопка отправки -->
+                <button type="submit" class="btn btn-primary">
+                    <i class="fas fa-paper-plane me-1"></i>Отправить отзыв
+                </button>
+
+            </form>
+
+        </div>
+    </div>
+    {% else %}
+    <div class="alert alert-info mt-3" style="background-color: #F6F1EE; border-color: #001F3E;">
+        <i class="fas fa-info-circle me-2"></i>Только авторизованные пользователи могут оставлять отзывы.
+    </div>
+    {% endif %}
+</div>
+
+<!-- СТИЛИ -->
+<style>
+    .star-rating {
+        direction: rtl;
+        unicode-bidi: bidi-override;
+        display: inline-flex;
+        font-size: 1.5rem;
+    }
+
+        .star-rating input[type="radio"] {
+            display: none;
+        }
+
+        .star-rating label {
+            color: #A79DFD;
+            cursor: pointer;
+            transition: color 0.2s ease;
+        }
+
+            .star-rating input[type="radio"]:checked ~ label,
+            .star-rating label:hover,
+            .star-rating label:hover ~ label {
+                color: #E5662F;
+            }
+
+    .star-display i {
+        font-size: 1.25rem;
+    }
+
+    /* Стили для карточек отзывов */
+    .card {
+        transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+        }
+
+    /* Стили для кнопок */
+    .btn-primary {
+        background-color: #A79DFD;
+        border-color: #A79DFD;
+    }
+
+        .btn-primary:hover {
+            background-color: #8f85d9;
+            border-color: #8f85d9;
+        }
+
+    /* Кастомные стили для форм */
+    .form-control:focus {
+        border-color: #A79DFD;
+        box-shadow: 0 0 0 0.25rem rgba(167, 157, 253, 0.25);
+    }
+</style>
+{% endblock %}

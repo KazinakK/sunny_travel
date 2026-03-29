@@ -1,0 +1,71 @@
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003" ToolsVersion="4.0">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>e1a448bd-759a-477d-b977-dcdf0d717e01</ProjectGuid>
+    <ProjectHome>.</ProjectHome>
+    <StartupFile>sunny_travel.py</StartupFile>
+    <SearchPath>
+    </SearchPath>
+    <WorkingDirectory>.</WorkingDirectory>
+    <OutputPath>.</OutputPath>
+    <Name>sunny_travel</Name>
+    <RootNamespace>sunny_travel</RootNamespace>
+    <SuppressEnvironmentCreationPrompt>True</SuppressEnvironmentCreationPrompt>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)' == 'Debug' ">
+    <DebugSymbols>true</DebugSymbols>
+    <EnableUnmanagedDebugging>false</EnableUnmanagedDebugging>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)' == 'Release' ">
+    <DebugSymbols>true</DebugSymbols>
+    <EnableUnmanagedDebugging>false</EnableUnmanagedDebugging>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="app\forms.py" />
+    <Compile Include="app\models.py" />
+    <Compile Include="app\utils.py" />
+    <Compile Include="app\views\admin.py" />
+    <Compile Include="app\views\auth.py" />
+    <Compile Include="app\views\main.py" />
+    <Compile Include="app\views\search.py" />
+    <Compile Include="app\views\tour.py" />
+    <Compile Include="app\__init__.py" />
+    <Compile Include="config.py" />
+    <Compile Include="run.py" />
+    <Compile Include="sunny_travel.py" />
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="app\" />
+    <Folder Include="app\static\css\" />
+    <Folder Include="app\static\uploads\" />
+    <Folder Include="app\templates\" />
+    <Folder Include="app\static\" />
+    <Folder Include="app\templates\tour\" />
+    <Folder Include="app\views\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include=".env" />
+    <Content Include="app\static\css\style.css" />
+    <Content Include="app\templates\add_tour.html" />
+    <Content Include="app\templates\admin.html" />
+    <Content Include="app\templates\dashboard.html" />
+    <Content Include="app\templates\edit_tour.html" />
+    <Content Include="app\templates\login.html" />
+    <Content Include="app\templates\base.html" />
+    <Content Include="app\templates\index.html" />
+    <Content Include="app\templates\register.html" />
+    <Content Include="app\templates\search.html" />
+    <Content Include="app\templates\tour\detail.html" />
+    <Content Include="requirements.txt" />
+  </ItemGroup>
+  <Import Project="$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v$(VisualStudioVersion)\Python Tools\Microsoft.PythonTools.targets" />
+  <!-- Uncomment the CoreCompile target to enable the Build command in
+       Visual Studio and specify your pre- and post-build commands in
+       the BeforeBuild and AfterBuild targets below. -->
+  <!--<Target Name="CoreCompile" />-->
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+</Project>

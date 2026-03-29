@@ -1,0 +1,61 @@
+﻿{% extends 'base.html' %}
+{% block title %}Мои бронирования – Sunny Travel{% endblock %}
+{% block content %}
+<style>
+    h1 {
+        color: #001F3E;
+    }
+    .card-header.bg-light {
+        background-color: #A79DFD !important;
+    }
+    .card-header strong {
+        color: #001F3E;
+    }
+    .btn-outline-danger {
+        color: #E5662F;
+        border-color: #E5662F;
+    }
+    .btn-outline-danger:hover {
+        background-color: #E5662F;
+        color: #F6F1EE;
+    }
+    .badge.bg-info {
+        background-color: #5DADE2 !important;
+        color: #F6F1EE;
+    }
+</style>
+<div class="row mb-4">
+    <div class="col-md-12">
+        <h1 class="mb-0"><i class="fas fa-suitcase me-2"></i>Мои бронирования</h1>
+        <p class="text-muted">Здесь отображаются все ваши активные и завершённые туры</p>
+    </div>
+</div>
+
+{% if bookings %}
+<div class="row">
+    {% for booking in bookings %}
+    <div class="col-md-6 mb-4">
+        <div class="card h-100">
+            <div class="card-header bg-light d-flex justify-content-between">
+                <strong>{{ booking.tour.title }}</strong>
+                <span class="badge bg-info">{{ booking.number_of_people }} чел.</span>
+            </div>
+            <div class="card-body">
+                <p><i class="fas fa-map-marker-alt me-1"></i> {{ booking.tour.country }}, {{ booking.tour.city }}</p>
+                <p><i class="fas fa-calendar-alt me-1"></i> {{ booking.tour.start_date }} – {{ booking.tour.end_date }}</p>
+                <p><i class="fas fa-money-bill me-1"></i> {{ booking.tour.price }} ₽</p>
+                <p><small class="text-muted">Забронировано: {{ booking.booked_at.strftime('%d.%m.%Y') }}</small></p>
+                <form method="POST" action="{{ url_for('tour.cancel_booking', booking_id=booking.id) }}" onsubmit="return confirm('Отменить бронирование?');">
+                    <button type="submit" class="btn btn-sm btn-outline-danger">
+                        <i class="fas fa-times-circle me-1"></i> Отменить
+                    </button>
+                </form>
+            </div>
+        </div>
+    </div>
+    {% endfor %}
+</div>
+{% else %}
+<div class="alert alert-info"><i class="fas fa-info-circle me-2"></i>Вы ещё не бронировали ни одного тура.</div>
+{% endif %}
+{% endblock %}
